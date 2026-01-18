@@ -1,2 +1,2 @@
 # sinchan.demo
-lead with kindness,live with gratitude
+lead with kindness,live with gratitude....
